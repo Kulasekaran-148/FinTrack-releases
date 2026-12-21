@@ -1,0 +1,54 @@
+{
+ "releases": [
+  {
+   "version": "0.5.0",
+   "date": "2026-12-22",
+   "notes": [
+    "New Home tab: what you spent, received and invested, for any period and account.",
+    "See this month against your usual month, money in and out over six months, and a calendar of daily spending.",
+    "See where the money went, by category or by who was paid.",
+    "Upcoming payments: bills, subscriptions and investments found in your messages and past payments, or added by you.",
+    "Optional notifications: a daily summary, and a sound for large payments.",
+    "Back up everything to an encrypted file, restore it, export to a spreadsheet, or erase all data.",
+    "EMI calculator, light and dark theme choice, and your name in the greeting.",
+    "The app now tells you about new versions and installs them.",
+    "Refunds now reduce what you spent instead of counting as money received."
+   ],
+   "downloads": {}
+  },
+  {
+   "version": "0.4.0",
+   "date": "2026-12-21",
+   "notes": [
+    "Connect Gmail to record payments from bank alert emails.",
+    "Notifications for recorded payments, with buttons to correct the category.",
+    "A review list for payments recorded automatically."
+   ],
+   "downloads": {}
+  },
+  {
+   "version": "0.3.0",
+   "date": "2026-12-21",
+   "notes": [
+    "Record payments from the notifications of bank and payment apps."
+   ],
+   "downloads": {}
+  },
+  {
+   "version": "0.2.0",
+   "date": "2026-12-17",
+   "notes": [
+    "Record payments from bank SMS."
+   ],
+   "downloads": {}
+  },
+  {
+   "version": "0.1.0",
+   "date": "2026-12-17",
+   "notes": [
+    "Accounts, transactions, categories, currencies and app lock."
+   ],
+   "downloads": {}
+  }
+ ]
+}
