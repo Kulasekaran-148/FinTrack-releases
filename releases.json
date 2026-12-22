@@ -1,6 +1,50 @@
 {
  "releases": [
   {
+   "version": "0.7.0",
+   "date": "2026-12-23",
+   "notes": [
+    "A new look for Home, with an icon and colour for every category.",
+    "Good things are green and bad things are red everywhere, with a triangle for up or down.",
+    "Every card on Home has its own period and account.",
+    "Your profile: a photo you can crop, and optional details about you, kept on this phone.",
+    "Notifications in one place: payments to review, budgets, payments due soon and updates; the number shows on your profile picture.",
+    "Hide amounts, or switch between light and dark, from the top of Home.",
+    "Tap a budget for its transactions, its last six months and to change it; past months keep the limit they had.",
+    "Upcoming payments show what is overdue or due soon; mark one as paid, or change its amount or date once or from now on.",
+    "Money in and out: choose a month to see how much was not spent, and open its details.",
+    "Spending calendar: month or week, amount or number of payments; hold a day to see where the money went.",
+    "Recent transactions on Home can be filtered by category.",
+    "Transactions: sort by date or amount, either way round, and show only amounts in a range.",
+    "After you correct a transaction's account, the app offers to move the similar ones too.",
+    "Payments in other currencies whose exchange rate was missing now get it by themselves, and count in your totals."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.7.0/FinTrack.apk",
+     "sha256": "14f6fc034d10a7f9e9ec01e4dbda11f40d5caad06adbff1f21c3797c5ffff160"
+    }
+   }
+  },
+  {
+   "version": "0.6.0",
+   "date": "2026-12-22",
+   "notes": [
+    "Set a monthly limit for any category or subcategory, see what is left, and get a notification at 80% and 100%.",
+    "The review list only asks about payments without a category or account, and one answer settles all payments to the same payee.",
+    "Add a new category or subcategory right where you pick one, while correcting a transaction.",
+    "After you correct a category, the app offers to change that payee's other transactions too.",
+    "Upcoming payments: choose next week, 15 or 30 days, see the total, and skip a payment once or stop tracking it.",
+    "The spending trend is interactive: tap a day for its amount, or drag across days to see the change.",
+    "Money in and out over six months now shows amounts, with an axis and grid lines.",
+    "Payee names are written the same way everywhere, and long ones scroll instead of being cut off.",
+    "Transactions show the category and the account on separate lines, and both accounts for a transfer.",
+    "\"Sent to people\" is now called \"P2P\".",
+    "Fixed: a payment could be recorded on a future day when the bank's message had a wrong date."
+   ],
+   "downloads": {}
+  },
+  {
    "version": "0.5.0",
    "date": "2026-12-22",
    "notes": [
