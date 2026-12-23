@@ -1,6 +1,24 @@
 {
  "releases": [
   {
+   "version": "0.7.2",
+   "date": "2026-12-23",
+   "notes": [
+    "Account balances are now right: set what an account holds once, and the app keeps it up to date.",
+    "When a message states your balance, the app corrects the account to it, and shows any difference so you can add what is missing or leave it.",
+    "Credit cards show what you owe, worked out from the limit left. Add the card's credit limit once.",
+    "An account whose balance isn't known says \"Not set\", and the net balance leaves it out.",
+    "Mark any expense as repeating while adding or editing it: every week, month, 3 months, year, or any number of days, weeks or months.",
+    "Fixed: the update card on Home had no space below it."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.7.2/FinTrack.apk",
+     "sha256": "f66c498d15fbe02473b0c4de9904bfe7f5c999ba16031389e70c5b09676a1186"
+    }
+   }
+  },
+  {
    "version": "0.7.1",
    "date": "2026-12-23",
    "notes": [
