@@ -1,6 +1,22 @@
 {
  "releases": [
   {
+   "version": "0.7.3",
+   "date": "2026-12-23",
+   "notes": [
+    "A debit card and its bank account now share one balance: choose \"Uses the balance of\" when editing the card, or say yes when the app asks. The card is listed under its bank account.",
+    "See where a balance comes from: the account names the SMS, notification or email, and a tap shows the message with the amount marked.",
+    "Credit cards show how the amount owed was worked out.",
+    "Fixed: editing an account made the app forget which bank it belongs to. Accounts this happened to are repaired."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.7.3/FinTrack.apk",
+     "sha256": "0f28e85ca8a0e4ae0eb811fe3b631669956af7d3627f1774fdcd6d530f5aa8fc"
+    }
+   }
+  },
+  {
    "version": "0.7.2",
    "date": "2026-12-23",
    "notes": [
