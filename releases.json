@@ -1,6 +1,25 @@
 {
  "releases": [
   {
+   "version": "0.7.1",
+   "date": "2026-12-23",
+   "notes": [
+    "New: a report of any month or period, with your totals, a chart by category and every expense. Save or share it as a picture or a PDF, from Home or a month's page.",
+    "In the report you can leave out the list of expenses, or the names of who was paid.",
+    "Optional: a notification at the end of each month when your report is ready (Settings).",
+    "Payments to people: the notification asks what it was for, and your answer counts for that payment only. Turn on \"Always for\" a person when it is the same every time.",
+    "Payments to people you haven't answered are listed under Notifications; answering is optional.",
+    "Fixed: correcting one payment to a person changed the category of later payments to other people too. What was learned that way is removed; categories already set stay as they are.",
+    "Fixed: the message with \"Undo\" after marking a payment as paid now goes away by itself."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.7.1/FinTrack.apk",
+     "sha256": "17ff29a644e731becad94a1cf7f0715cc794a2d7fc6d61dc0459f5ec8da6b546"
+    }
+   }
+  },
+  {
    "version": "0.7.0",
    "date": "2026-12-23",
    "notes": [
