@@ -1,6 +1,25 @@
 {
  "releases": [
   {
+   "version": "0.8.0",
+   "date": "2026-12-24",
+   "notes": [
+    "FinTrack is now called Finora, with a new logo. Your data and settings stay as they are.",
+    "New: Investments, in the bar at the bottom: what you hold, what you paid, what it is worth now, and a line of its value over time.",
+    "Add shares and funds from your CDSL or NSDL statement, from Gmail or a PDF. It is opened on this phone only, and its password is kept in the phone's secure storage.",
+    "Funds are priced daily from the public price list; shares keep the value in your last statement. Anything else, such as gold, you can type in.",
+    "Accounts shows your net worth: accounts and investments together.",
+    "New: Colours, in Settings: choose the accent and background, pick a ready-made set, or let the app surprise you. The icon on the home screen can match.",
+    "Settings moved to the top of Home, beside the app's name and version."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.8.0/FinTrack.apk",
+     "sha256": "d86b51ed3c5a1b3150363cfdcb8cc6a31741f78bf83258e3e90fee76c728e13e"
+    }
+   }
+  },
+  {
    "version": "0.7.3",
    "date": "2026-12-23",
    "notes": [
