@@ -1,6 +1,20 @@
 {
  "releases": [
   {
+   "version": "0.8.2",
+   "date": "2026-12-25",
+   "notes": [
+    "Recent transactions, and other lists that show the date, now show the time too.",
+    "Home has one account selector, in the Spent card at the top. It sets the account for Spent, Your spending, Where it went and Recent transactions."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.8.2/FinTrack.apk",
+     "sha256": "7b7997e55643bd80d043ebcc1571c07911018337cf7f7846a2234a3e722cdae5"
+    }
+   }
+  },
+  {
    "version": "0.8.1",
    "date": "2026-12-25",
    "notes": [
