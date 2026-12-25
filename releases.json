@@ -1,6 +1,22 @@
 {
  "releases": [
   {
+   "version": "0.8.1",
+   "date": "2026-12-25",
+   "notes": [
+    "The Spent card on Home has a new glassy look in your accent colour, in light and dark.",
+    "The spending line on Home has a soft fill in your accent colour under it.",
+    "Investments no longer shows what you paid as the portfolio value: it says \"Not known yet\" until a value is known.",
+    "Investments now offers to read your CDSL or NSDL statement, which lists your shares and funds with what they are worth."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.8.1/FinTrack.apk",
+     "sha256": "6aae987f864d5cc5728c105df93dc388ae7504d8a7da362d7fcbfdceda042171"
+    }
+   }
+  },
+  {
    "version": "0.8.0",
    "date": "2026-12-24",
    "notes": [
