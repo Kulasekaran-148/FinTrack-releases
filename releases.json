@@ -1,6 +1,21 @@
 {
  "releases": [
   {
+   "version": "0.8.4",
+   "date": "2026-12-28",
+   "notes": [
+    "New in Settings: Import a bank statement (PDF or CSV). It finds payments that no SMS or email reported and adds only those, without duplicates.",
+    "You see the list before anything is added, and the last import can be undone. The statement is read on your phone and sent nowhere.",
+    "The Transactions tab now shows the time of each payment."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.8.4/FinTrack.apk",
+     "sha256": "ef3706335355de94694e01313703b460efc0699269991c310c2a43cedd80821e"
+    }
+   }
+  },
+  {
    "version": "0.8.3",
    "date": "2026-12-28",
    "notes": [
