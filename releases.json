@@ -1,6 +1,24 @@
 {
  "releases": [
   {
+   "version": "0.10.0",
+   "date": "2026-12-28",
+   "notes": [
+    "Transactions has a new look: one drawer, \"Filter & Sort\", in place of the separate buttons. Its button tells how many transactions you will see.",
+    "You can now also filter by account, by type (spent, received or invested) and by any range of dates.",
+    "Transactions can be searched by name, note, category or account. Tap the month to jump to another one.",
+    "New in Settings: Calculators. Basic, EMI, loan, GST, fixed deposit and recurring deposit.",
+    "Screenshots are now allowed unless you turn them off in Settings, Privacy, \"Allow screenshots\". While they are allowed, your amounts can also be seen in the list of recent apps. If you had changed this setting before, your choice stays.",
+    "Red is easier to see in dark mode."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.10.0/FinTrack.apk",
+     "sha256": "168963ba369dbef67835327cef0f32b3ddfced3c25df37809afcc4b4de916f1e"
+    }
+   }
+  },
+  {
    "version": "0.9.0",
    "date": "2026-12-28",
    "notes": [
