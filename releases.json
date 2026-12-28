@@ -1,6 +1,25 @@
 {
  "releases": [
   {
+   "version": "0.9.0",
+   "date": "2026-12-28",
+   "notes": [
+    "Paid for friends too? Open the payment and choose \"Split with friends\". Only your share counts as spending and in budgets.",
+    "Shared expenses, on Home and in Settings, lists who still owes you. When money comes in that could be a friend's share, Finora asks you; one tap links it.",
+    "Finora reminds you of open shares every week. You can change how often, pause it for one expense, or send a friend a ready-made message.",
+    "Transactions can be sorted by date, amount or number of transactions, and filtered by several categories and subcategories. The total of what you see is on top.",
+    "Hold a transaction to select it, tap others to add them, then delete or hide them all. Hidden ones still count in your totals.",
+    "Notes are shown in the lists. \"Click here\" opens a long one.",
+    "You can choose an icon for every category and subcategory, from ten packs."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.9.0/FinTrack.apk",
+     "sha256": "a4a9b2339c6fd74426b9e75626eb42f451d9df140c713ad055ca12b8d91b9610"
+    }
+   }
+  },
+  {
    "version": "0.8.4",
    "date": "2026-12-28",
    "notes": [
