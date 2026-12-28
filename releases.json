@@ -1,6 +1,20 @@
 {
  "releases": [
   {
+   "version": "0.8.3",
+   "date": "2026-12-28",
+   "notes": [
+    "New in Settings, Auto-capture: Run in the background. It shows the settings that keep your phone from stopping Finora, by phone maker.",
+    "When two messages may be about one payment or two, Notifications now asks you. If they are two, the missing payment is recorded."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.8.3/FinTrack.apk",
+     "sha256": "833974b5ae143aa90e326d8717602c59aae7e0f18f08b37bc94160654adae2ee"
+    }
+   }
+  },
+  {
    "version": "0.8.2",
    "date": "2026-12-25",
    "notes": [
