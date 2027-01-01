@@ -1,6 +1,24 @@
 {
  "releases": [
   {
+   "version": "0.11.0",
+   "date": "2027-01-01",
+   "notes": [
+    "Back up to your own Google Drive: every night on Wi-Fi, encrypted with a passphrase only you know. Turn it on in Settings, Backup and data.",
+    "On a new phone, restore everything from Google Drive or from a file, right from the first screen.",
+    "Setting up Finora is new: it can import your past payments, lets you confirm your accounts, and helps you set a lock.",
+    "Home shows what is left to set up, with suggested budgets based on your spending and ready-made colours to pick from. You can hide it.",
+    "The app lock can now use a PIN and a pattern together. Either one opens the app.",
+    "The tagline \"Know your money\" is under the name on Home."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.11.0/FinTrack.apk",
+     "sha256": "d1b281f1794f10264b14115ec27bfd8eaaadd7bf1f51ae1b983674424370c9bf"
+    }
+   }
+  },
+  {
    "version": "0.10.0",
    "date": "2026-12-28",
    "notes": [
