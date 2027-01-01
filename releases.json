@@ -1,6 +1,29 @@
 {
  "releases": [
   {
+   "version": "0.13.0",
+   "date": "2027-01-02",
+   "notes": [
+    "Home has a new row under the greeting to choose the period and the account. It stays in view while you scroll.",
+    "The period you choose now counts for the whole page. Before, \"Last month\" changed only the Spent card; now your spending chart, the calendar and \"Where it went\" follow.",
+    "New to Finora? A short tour shows you around after setting up. You can see it again any time: Settings, \"Replay the tour\".",
+    "You can turn off the check for updates at launch, and the tilt of the Spent card, in Settings.",
+    "Finora stays awake while you sign in to Google, so the sign-in page shouldn't get stuck while it waits for the app.",
+    "The pictures on the first screens are sharp on every device.",
+    "On Linux, Finora now tells you when there is a new version and opens the download."
+   ],
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.13.0/Finora-linux-x64.tar.gz",
+     "sha256": "92c26bf43fddb2ac8674bb2d96f28a8e21233685f7e8b404354613b769fac849"
+    },
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.13.0/FinTrack.apk",
+     "sha256": "c3931194490d0f445bb1c5fad19ec948ee108bf1e5c3055d0fe8e323818ee407"
+    }
+   }
+  },
+  {
    "version": "0.12.0",
    "date": "2027-01-01",
    "notes": [
@@ -11,6 +34,10 @@
     "Screens fit better on very small phones with large text."
    ],
    "downloads": {
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.12.0/Finora-linux-x64.tar.gz",
+     "sha256": "2889af71cb19031daf7902d87ee82a83c163797621f3e70fdda48c7a0ba1295f"
+    },
     "android": {
      "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.12.0/FinTrack.apk",
      "sha256": "b37230a76b4b26a4d8ec4a40dfad2d59139ce109d17e9a9953d7086469b97e68"
@@ -29,6 +56,10 @@
     "The tagline \"Know your money\" is under the name on Home."
    ],
    "downloads": {
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.11.0/Finora-linux-x64.tar.gz",
+     "sha256": "7e7c203dad6dae62b65ab34d986416de86a780ac459876448821a6961f86e5be"
+    },
     "android": {
      "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.11.0/FinTrack.apk",
      "sha256": "d1b281f1794f10264b14115ec27bfd8eaaadd7bf1f51ae1b983674424370c9bf"
@@ -47,6 +78,10 @@
     "Red is easier to see in dark mode."
    ],
    "downloads": {
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.10.0/Finora-linux-x64.tar.gz",
+     "sha256": "df6f3569e585adee81641416981c17563423baff75bea1e926cbcf6a2c4955f0"
+    },
     "android": {
      "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.10.0/FinTrack.apk",
      "sha256": "168963ba369dbef67835327cef0f32b3ddfced3c25df37809afcc4b4de916f1e"
