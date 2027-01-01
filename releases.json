@@ -1,6 +1,23 @@
 {
  "releases": [
   {
+   "version": "0.12.0",
+   "date": "2027-01-01",
+   "notes": [
+    "Dark mode is darker: nearly black, with a thin line around the cards. A background colour you mixed yourself stays as it is.",
+    "The Spent card on Home leans with your phone, and light moves across it. It stays still if animations are turned off on your phone.",
+    "A friend paid for you? Add it under Shared expenses with \"A friend paid for me\". Your share counts as spending, and Finora keeps track of what you owe.",
+    "When you pay a friend back, Finora asks if the payment is for that expense, so it isn't counted twice. Paid in cash? Use \"Mark as paid\".",
+    "Screens fit better on very small phones with large text."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.12.0/FinTrack.apk",
+     "sha256": "b37230a76b4b26a4d8ec4a40dfad2d59139ce109d17e9a9953d7086469b97e68"
+    }
+   }
+  },
+  {
    "version": "0.11.0",
    "date": "2027-01-01",
    "notes": [
