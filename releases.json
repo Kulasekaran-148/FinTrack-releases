@@ -1,6 +1,27 @@
 {
  "releases": [
   {
+   "version": "0.14.0",
+   "date": "2027-01-02",
+   "notes": [
+    "Every calculator has an info button that explains how each figure is calculated: in words, as a formula, and with the numbers you typed in.",
+    "In \"Finish setting up\" you can mark a step as done yourself: tap its circle. Tap again to take it back.",
+    "Finora looks for a new version whenever you come back to Home, not only when it starts. You can turn this off in Settings.",
+    "\"Import statement\" on Accounts now says what it is, instead of only showing an icon.",
+    "Switching between light and dark is faster."
+   ],
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.14.0/Finora-linux-x64.tar.gz",
+     "sha256": "985805da5aba46248fdb86f4e786c786107c7aa434a01bf162284ab8e854319f"
+    },
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.14.0/FinTrack.apk",
+     "sha256": "c151fb3a9e38c61f798886ac42ab1b1b10b302184544dbefda1fa94259d3de43"
+    }
+   }
+  },
+  {
    "version": "0.13.0",
    "date": "2027-01-02",
    "notes": [
