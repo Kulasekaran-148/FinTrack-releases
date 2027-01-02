@@ -1,6 +1,34 @@
 {
  "releases": [
   {
+   "version": "0.15.1",
+   "date": "2027-01-02",
+   "notes": [
+    "Split a payment by category: one supermarket bill can be groceries, household and a snack, each with its own amount and note. Budgets and reports count each part in its category.",
+    "A part can also be for a friend, who then owes you just that part.",
+    "Getting money back from work, a friend or an insurer? Turn on \"I'll get this back\" and the payment doesn't count as spending.",
+    "When the money comes in, \"This pays back…\" settles one or more earlier payments, also ones you never marked.",
+    "Names you used before are offered in a list when you split a payment or add what a friend paid.",
+    "\"Shared expenses\" is now called \"Owed and shared\". If not everything comes back, choose \"Stop waiting\" and the rest counts as your spending.",
+    "Adding and editing a transaction has a new look on phones.",
+    "Recent transactions are now near the top of Home, right under the Spent card.",
+    "With the tilt turned off, the Spent card always lies flat.",
+    "A wrong passphrase is now noticed before a backup starts to restore.",
+    "On a computer, the old page glides out when you switch pages.",
+    "Do you sync several devices? Update all of them: an older version stops syncing until it is updated."
+   ],
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.15.1/Finora-linux-x64.tar.gz",
+     "sha256": "52d19b8319941f360b8c553e3f9d2efbfabcf93dfa6fda4b64948889a0da11df"
+    },
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.15.1/FinTrack.apk",
+     "sha256": "1fe63eb4887027f318c457450fb73307481a16fd12890d72e8a7b54d78db0061"
+    }
+   }
+  },
+  {
    "version": "0.15.0",
    "date": "2027-01-02",
    "notes": [
