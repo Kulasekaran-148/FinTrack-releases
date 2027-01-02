@@ -1,6 +1,28 @@
 {
  "releases": [
   {
+   "version": "0.15.0",
+   "date": "2027-01-02",
+   "notes": [
+    "Keep your phone and computer in step: turn on \"Sync with your other devices\" in Settings, Backup and data. Changes go through your own Google Drive, encrypted with your passphrase.",
+    "A new device can join your others right from the first screen: choose Google Drive and type the same passphrase.",
+    "Finora for Linux has a new design for wide windows, with a menu on the left. In a narrow window it looks like the phone app.",
+    "On Linux you can now open and save files: backups, reports, bank statements and your photo. Google Drive backup works there too.",
+    "A PIN now has 6 digits. A shorter or longer one you already have goes on working until you change it. On a computer you can type it on the keyboard.",
+    "Going back to the first page of the setup works again."
+   ],
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.15.0/Finora-linux-x64.tar.gz",
+     "sha256": "5f4f66e85d5df5e303268fd2f6ec672048a4c0c00103169d60c318ef0ffbe95e"
+    },
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/FinTrack-releases/releases/download/v0.15.0/FinTrack.apk",
+     "sha256": "7eb0251ec741241d9db15782f92da34e80b2a15870b161dacb7eb84ed02ead5c"
+    }
+   }
+  },
+  {
    "version": "0.14.0",
    "date": "2027-01-02",
    "notes": [
